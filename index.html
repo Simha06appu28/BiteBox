@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bite Box</title>
+    <title>Home | Bite Box</title>
     <!--favicon-->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/logo.ico">
+    <link rel="shortcut icon"  href="assets/images/logo/logo.ico" type="x-icon ">
     <!--custom stylesheets-->
     <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -17,7 +17,7 @@
 </head>
 
 <body>
-    <header class="flex justify-content-between align-items-center">
+    <header class="flex justify-content-between align-items-center position-fixed bg-dark">
         <div class="flex justify-content-between align-items-center">
             <img class='h-100' src="assets/images/logo/logo_without_bg.png" alt="Bite Box Logo" class="logo">
             <h1>Bite Box</h1>
@@ -26,8 +26,13 @@
 
         <nav class="a.no-decoration">
             <ul class="flex justify-content-between align-items-centern ">
+                <li class="a.no-decoration">
+                <a class="no-decoration hower-yellow" href="index.html">
                   <i class="fa-solid fa-user hower-yellow "></i>
-                    <a class="hower-yellow" href=""> Home</a>
+                  </a>
+        </li>
+                  <li class="a.no-decoration">
+                    <a class="hower-yellow" href="Menu.html"> Menu</a>
                 </li>
                 <li class="a.no-decoration">
                     <a class="hower-yellow" href=""> About</a>
@@ -40,24 +45,29 @@
                 </li>
                 <li class="a.no-decoration">
                  <button class="btn hower-yellow">Login <i class="fa-solid fa-right-to-bracket"></i></button>
+                </li>
             </ul>
         </nav>
 
     </header>
 </body>
 <main>
-    <section class="flex justify-content-center align-items-center">
-        <div class="flex justify-content-center align-items-center">
-            <h1>Delicious bites in minutes!</h1>
+    <section class="hero flex justify-content-center align-items-center ">
+        <div class=" flex justify-content-center align-items-center">
             <h2>
-            <button class="btn hower-yellow">Order Now</button>
+                Delicious bites in minutes!
             </h2>
-
-            
+            <button class="btn hower-yellow">
+                Order Now
+            </button>
         </div>
+    </section>
 </main>
-<footer>
-    <p>&copy; 2026 Bite Box. All rights reserved.</p>
+<footer class="position-fixed ">
+    <div>
+<p>&copy; 2026 Bite Box. All rights reserved.</p>
+    </div>
+    
 </footer>
 </body>
 
