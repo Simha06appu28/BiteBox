@@ -13,6 +13,7 @@ main {
     
 }
 
+
 footer {
     height: 3vh;
     min-height: 22px;
@@ -107,6 +108,7 @@ button.login {
     margin: 2px;
 }
 .card { 
+    margin: auto;
     width: 180px;
     height: 320px;
     overflow: hidden;
@@ -155,4 +157,23 @@ button.login {
     background-color: white;
     box-shadow: inset 1px 1px 1px 1px rgba(0, 0, 0, 0.386);
 }
+}
+.menu-container {
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+@media screen and (max-width: 400px) {
+    .menu-container {
+        grid-template-columns: auto auto;
+    }
+}
+del{
+    font-style: times new roman;
+    font-weight: 100;
+    color: rgb(255, 0, 0);
 }
