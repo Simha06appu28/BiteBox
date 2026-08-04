@@ -177,3 +177,56 @@ del{
     font-weight: 100;
     color: rgb(255, 0, 0);
 }
+form>div{
+    padding: 5px;
+}
+
+#auth-container{
+    width: 30%;
+    max-width: 250px;
+    /* min-height: 40vh; */
+    /* margin: auto;
+    background-color: chartreuse; */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+label{
+    visibility: hidden;
+   
+}
+form{
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+input::placeholder{
+    font-size: xx-small;
+}
+input:focus{
+    outline: 1px rgb(0, 0, 0)   solid;
+}
+fieldset{
+    border:none;
+    gap: 5px;
+}
+.login-btn {
+    display: block;
+    margin: 10px auto;
+    background-color: red;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.red{
+    color: red;
+}
+.p-5{
+    padding: 5px;
+}
